@@ -10,10 +10,9 @@ pull_request_rules:
       label:
         add:
           - enhancement
-  - name: queue when labelled queue-me
+  - name: queue everything
     conditions:
       - base=main
-      - label=queue-me
     actions:
       queue:
         name: default
